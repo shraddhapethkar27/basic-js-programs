@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Square</title>
+</head>
+<body>
+    <h1>Find square of a number</h1>
+    <button onclick="square()">find square</button>
+    <h2 id="output">Output:</h2>
+
+    <script>
+        function square() {
+
+            let num = Number(prompt("Enter Number : "));
+
+            let result = num * num;
+
+            document.getElementById("output").innerHTML =
+            "Square of "+ num + " is : " + result;
+        }
+    </script>
+
+</body>
+</html>

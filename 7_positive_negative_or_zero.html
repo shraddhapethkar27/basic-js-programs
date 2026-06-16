@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positive Negative</title>
+</head>
+<body>
+    <h1>Check whether the number is Positive, Negative or Zero</h1>
+    <button onclick="checkNumber()">Check</button>
+    <h2 id="Output">output:</h2>
+
+    <script>
+        function checkNumber() {
+
+            let num = Number(prompt("Enter Number : "));
+
+            if(num > 0) {
+                document.getElementById("output").innerHTML =
+                "Positive Number";
+            }
+            else if(num < 0) {
+                document.getElementById("output").innerHTML =
+                "Negative Number";
+            }
+            else {
+                document.getElementById("output").innerHTML =
+                "Number is Zero";
+            }
+        }
+    </script>
+
+</body>
+</html>

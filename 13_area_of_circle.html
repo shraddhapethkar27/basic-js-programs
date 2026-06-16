@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area and Circumference of Circle</title>
+</head>
+<body>
+    <h1>Area and Circumference of Circle</h1>
+    <button onclick="circle()">Calculate</button>
+    <h2 id="output">Output:</h2>
+
+    <script>
+        function circle() {
+
+            let radius = Number(prompt("Enter Radius : "));
+
+            let area = 3.14 * radius * radius;
+
+            let circumference = 2 * 3.14 * radius;
+
+            document.getElementById("output").innerHTML =
+            "Radius = " + radius +
+            "<br>" +
+            "Area of Circle = " + area +
+            "<br>" +
+            "Circumference of Circle = " + circumference;
+        }
+    </script>
+
+</body>
+</html>

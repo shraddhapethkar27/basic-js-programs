@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Interest</title>
+</head>
+<body>
+    <h1>Calculate Simple Interest</h1>
+    <button onclick="interest()">Calculate</button>
+    <h2 id="output">output:</h2>
+
+    <script>
+        function interest() {
+
+            let p = Number(prompt("Enter Principal : "));
+            let r = Number(prompt("Enter Rate : "));
+            let t = Number(prompt("Enter Time : "));
+
+            let si = (p * r * t) / 100;
+
+            document.getElementById("output").innerHTML =
+            "Simple Interest = " + si;
+        }
+    </script>
+
+</body>
+</html>

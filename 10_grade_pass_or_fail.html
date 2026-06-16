@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Calculator</title>
+</head>
+<body>
+    <h1>Grade system</h1>
+    <button onclick="grade()">Calculate Grade</button>
+    <h2 id="output">Result : </h2>
+
+    <script>
+        function grade() {
+            let percentage = Number(prompt("Enter Percentage : "));
+            if (percentage < 0 || percentage > 100) {
+                document.getElementById("output").innerHTML =
+                "Invalid Percentage!";
+            }
+            else if (percentage >= 75) {
+                document.getElementById("output").innerHTML =
+                "Percentage : " + percentage + "%<br>" +
+                "Grade : A<br>" +
+                "Class : Distinction";
+
+            }
+            else if (percentage >= 60) {
+                document.getElementById("output").innerHTML =
+                "Percentage : " + percentage + "%<br>" +
+                "Grade : B<br>" +
+                "Class : First Class";
+            }
+            else if (percentage >= 50) {
+                document.getElementById("output").innerHTML =
+                "Percentage : " + percentage + "%<br>" +
+                "Grade : C<br>" +
+                "Class : Second Class";
+            }
+            else if (percentage >= 40) {
+                document.getElementById("output").innerHTML =
+                "Percentage : " + percentage + "%<br>" +
+                "Grade : D<br>" +
+                "Class : Pass Class";
+            }
+            else {
+                document.getElementById("output").innerHTML =
+                "Percentage : " + percentage + "%<br>" +
+                "Result : Fail";
+            }
+        }
+    </script>
+</body>
+</html>

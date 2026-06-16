@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition Program</title>
+</head>
+<body>
+    <h1>Addition of Two Numbers</h1>
+    <button onclick="addition()">Add Numbers</button>
+    <h2 id="output">Result:</h2>
+
+    <script>
+        function addition() {
+            let num1 = parseInt(prompt("Enter Num1 : "));
+            let num2 = Number(prompt("Enter Num2 : "));
+
+            console.log(typeof(num1));
+            console.log(typeof(num2));
+
+            let sum = num1 + num2;
+
+            document.getElementById("output").innerHTML =
+            "Sum of " + num1 + " and " + num2 + " is : " + sum;
+        }
+    </script>
+</body>
+</html>

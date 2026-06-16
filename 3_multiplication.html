@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Program</title>
+</head>
+<body>
+    <h1>Multiplication of Two Numbers</h1>
+    <button onclick="multiplication()">Multiply</button>
+    <h2 id="output">Result:</h2>
+
+    <script>
+        function multiplication() {
+
+            let num1 = parseInt(prompt("Enter Num1 : "));
+            let num2 = Number(prompt("Enter Num2 : "));
+
+            console.log(typeof(num1));
+            console.log(typeof(num2));
+
+            let product = num1 * num2;
+
+            document.getElementById("output").innerHTML =
+            "Multiplication of " + num1 + " and " + num2 + " is : " + product;
+        }
+    </script>
+
+</body>
+</html>

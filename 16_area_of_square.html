@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Area of Square</title>
+</head>
+<body>
+    <h1>Area of Square</h1>
+    <button onclick="square()">Calculate Area</button>
+    <h2 id="output">Result : </h2>
+
+    <script>
+        function square() {
+
+            let side = Number(prompt("Enter Side : "));
+
+            let area = side * side;
+
+            document.getElementById("output").innerHTML =
+            "Side = " + side + "<br>" +
+            "Area of Square = " + area;
+        }
+    </script>
+
+</body>
+</html>

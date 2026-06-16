@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Total and Percentage Calculator</title>
+</head>
+<body>
+    <h1>Total and Percentage of 5 Subjects</h1>
+    <button onclick="calculate()">Calculate Result</button>
+    <h2 id="output">Output:</h2><hr>
+
+    <script>
+        function calculate() {
+
+            let marathi = Number(prompt("Enter Marathi Marks : "));
+            let hindi = Number(prompt("Enter Hindi Marks : "));
+            let english = Number(prompt("Enter English Marks : "));
+            let maths = Number(prompt("Enter Maths Marks : "));
+            let science = Number(prompt("Enter Science Marks : "));
+
+            let total = marathi + hindi + english + maths + science;
+
+            let per = total / 5;
+
+            document.getElementById("output").innerHTML =
+            "Your Total Marks are : " + total +
+            "<br>" +
+            "Your Percentage is : " + per + "%";
+        }
+    </script>
+
+</body>
+</html>

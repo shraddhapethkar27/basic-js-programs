@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Division Program</title>
+</head>
+<body>
+    <h1>Division of Two Numbers</h1>
+    <button onclick="division()">Divide</button>
+    <h2 id="output">Result:</h2>
+
+    <script>
+        function division() {
+
+            let num1 = parseInt(prompt("Enter Num1 : "));
+            let num2 = Number(prompt("Enter Num2 : "));
+
+            console.log(typeof(num1));
+            console.log(typeof(num2));
+
+            let quotient = num1 / num2;
+
+            document.getElementById("output").innerHTML =
+            "Division of " + num1 + " and " + num2 + " is : " + quotient;
+        }
+    </script>
+
+</body>
+</html>

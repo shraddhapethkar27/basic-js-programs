@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+    <title>Voting Eligibility</title>
+</head>
+<body>
+    <h1>Voting Eligibility Checker</h1>
+    <button onclick="checkVote()">Check Eligibility</button>
+    <h2 id="output">Result :</h2>
+
+    <script>
+        function checkVote() {
+            let age = Number(prompt("Enter your age:"));
+
+            if (age >= 18) {
+                document.getElementById("output").innerHTML =
+                    "Age: " + age + "<br>Eligible to Vote";
+            } else {
+                document.getElementById("output").innerHTML =
+                    "Age: " + age + "<br>Not Eligible to Vote";
+            }
+        }
+    </script>
+    
+</body>
+</html>

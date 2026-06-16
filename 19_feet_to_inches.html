@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feet Converter</title>
+</head>
+<body>
+    <h1>Feet to Centimeters and Inches</h1>
+    <button onclick="convert()">Convert</button>
+    <h2 id="output">Result : </h2>
+
+    <script>
+        function convert() {
+
+            let feet = Number(prompt("Enter Feet : "));
+
+            let cm = feet * 30.48;
+            let inches = feet * 12;
+
+            document.getElementById("output").innerHTML =
+            "Feet = " + feet + "<br>" +
+            "Centimeters = " + cm + "<br>" +
+            "Inches = " + inches;
+        }
+    </script>
+
+</body>
+</html>

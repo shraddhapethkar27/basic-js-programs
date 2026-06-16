@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even Odd</title>
+</head>
+<body>
+    <h1>Check whether the number is even or odd</h1>
+    <button onclick="check()">Check</button>
+    <h2 id="output">output:</h2>
+
+    <script>
+        function check() {
+
+            let num = Number(prompt("Enter Number : "));
+
+            if(num % 2 == 0) {
+                document.getElementById("output").innerHTML =
+                num + " is Even";
+            }
+            else {
+                document.getElementById("output").innerHTML =
+                num + " is Odd";
+            }
+        }
+    </script>
+
+</body>
+</html>

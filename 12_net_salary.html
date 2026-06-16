@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Net Salary</title>
+</head>
+<body>
+    <h1>Net Salary Calculator</h1>
+    <button onclick="salary()">Calculate</button>
+    <h2 id="output">Output:</h2>
+
+    <script>
+        function salary() {
+
+            let basic = Number(prompt("Enter Basic Salary : "));
+            let hra = Number(prompt("Enter HRA : "));
+            let da = Number(prompt("Enter DA : "));
+
+            let netSalary = basic + hra + da;
+
+            document.getElementById("output").innerHTML =
+            "Net Salary = ₹" + netSalary;
+
+        }
+    </script>
+    
+</body>
+</html>

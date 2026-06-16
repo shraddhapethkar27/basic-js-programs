@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Subtraction Program</title>
+</head>
+<body>
+    <h1>Substraction of Two Numbers</h1>
+    <button onclick="subtraction()">Subtract numbers</button>
+    <h2 id="output">Result:</h2>
+
+    <script>
+        function subtraction() {
+
+            let num1 = parseInt(prompt("Enter Num1 : "));
+            let num2 = Number(prompt("Enter Num2 : "));
+
+            let result = num1 - num2;
+
+            document.getElementById("output").innerHTML =
+            "Difference of " + num1 + " and " + num2 + " is : " + result;
+        }
+    </script>
+
+</body>
+</html>

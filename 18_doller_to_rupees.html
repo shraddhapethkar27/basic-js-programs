@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dollar to Rupees Converter</title>
+</head>
+<body>
+    <h1>Dollar to Rupees Converter</h1>
+    <button onclick="convert()">Convert</button>
+    <h2 id="output">Result : </h2>
+
+    <script>
+        function convert() {
+
+            let dollar = Number(prompt("Enter Dollars : "));
+
+            let rupees = dollar * 86;
+
+            document.getElementById("output").innerHTML =
+            "Dollar = $" + dollar + "<br>" +
+            "Rupees = ₹" + rupees;
+        }
+    </script>
+
+</body>
+</html>

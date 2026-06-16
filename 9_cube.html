@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cube</title>
+</head>
+<body>
+    <h1>Find cube of a number</h1>
+    <button onclick="cube()">find Cube</button>
+    <h2 id="output">Output:</h2>
+
+    <script>
+        function cube() {
+
+            let num = Number(prompt("Enter Number : "));
+
+            let result = num * num * num;
+
+            document.getElementById("output").innerHTML =
+            "Cube of "+ num + " is : " + result;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GB to MB Converter</title>
+</head>
+<body>
+    <h1>GB to MB Converter</h1>
+    <button onclick="convert()">Convert</button>
+    <h2 id="output">Result : </h2>
+
+    <script>
+        function convert() {
+
+            let gb = Number(prompt("Enter GB : "));
+
+            let mb = gb * 1024;
+
+            document.getElementById("output").innerHTML =
+            "GB = " + gb + "<br>" +
+            "MB = " + mb;
+        }
+    </script>
+
+</body>
+</html>
